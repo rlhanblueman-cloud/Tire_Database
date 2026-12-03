@@ -1,0 +1,6 @@
+{
+  "name": "A&B LINER INC. - Tire Monitoring System",
+  "description": "Offline-capable Progressive Web App for fleet tire tracking, serial registry, and Google Sheets synchronization for A&B LINER INC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
